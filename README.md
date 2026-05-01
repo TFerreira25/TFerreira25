@@ -1,10 +1,22 @@
-# 👋 Tiago Gomes | Full Stack Developer
-
 <div align="center">
 
-💻 Full Stack Developer  
-🚀 Building scalable & high-performance systems  
-📍 Lisbon, Portugal  
+# 🚀 Tiago Gomes
+
+### Full Stack Developer focused on scalable digital products
+
+Building high-performance systems with clean architecture and modern stacks.
+
+<br>
+
+<a href="https://tiagoferreiragomes.dev">
+  <img src="https://img.shields.io/badge/🌐%20Portfolio-000?style=for-the-badge" />
+</a>
+<a href="https://linkedin.com/in/tiago-ferreira-gomes-dev">
+  <img src="https://img.shields.io/badge/💼%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:tiago.fergomes@gmail.com">
+  <img src="https://img.shields.io/badge/📧%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -12,82 +24,80 @@
 
 ## ⚡ About Me
 
-I build fast, scalable, and clean web applications.
+I build scalable systems with a strong focus on performance, architecture, and real-world impact.
 
-Focused on performance, architecture, and real-world impact — not just code that "works".
-
-Always pushing for better solutions, cleaner systems, and smarter implementations.
+Not just code that works — systems that scale, perform, and last.
 
 ---
 
 ## 🧠 Tech Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,kafka,redis,rabbitmq" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vue,nuxt,react,nextjs,pinia" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,git,postman,azure" />
+</p>
+
+---
+
+## 🚀 What I Focus On
+
+- ⚡ High-performance applications  
+- 🧩 Scalable architectures  
+- 🔗 APIs & microservices  
+- 📊 Data-heavy systems (PDF/Excel processing)  
+- 🐳 Docker-based environments  
+
+---
+
+## 📊 GitHub Overview
+
 <div align="center">
 
-### 🚀 Backend
-PHP • Laravel • Kafka • Redis • RabbitMQ  
+<img 
+  src="https://github-readme-stats.vercel.app/api?username=TFerreira25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" 
+/>
 
-### 🎨 Frontend
-Vue • Nuxt • React • Next • Pinia  
+<br><br>
 
-### 🗄️ Databases
-MySQL • PostgreSQL  
-
-### ⚙️ Dev & Tools
-Docker • Git • Postman • Azure • Jira  
+<img 
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=TFerreira25&layout=compact&theme=tokyonight&hide_border=true" 
+/>
 
 </div>
-
----
-
-## 🚀 What I Do
-
-- 🧩 Design scalable architectures  
-- ⚡ Optimize performance & costs  
-- 🔗 Build APIs & microservices  
-- 🎯 Develop modern frontends  
-- 🐳 Work with Docker-based environments  
-
----
-
-## 🛠️ Current Focus
-
-- ⚡ High-performance platforms  
-- 📊 Data-heavy systems (PDF/Excel processing)  
-- 🧠 Clean architecture & modular systems  
-- 🚀 SSR apps with Nuxt  
 
 ---
 
 ## 🌍 Languages
 
+<div align="center">
+
 🇵🇹 Portuguese — Native  
 🇬🇧 English — B2  
 🇪🇸 Spanish — B1  
 
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-🌐 [Portfolio](https://tiagoferreiragomes.dev)  
-💼 [LinkedIn](https://linkedin.com/in/tiago-ferreira-gomes-dev)  
-📧 tiago.fergomes@gmail.com  
-
 </div>
 
 ---
 
+## 🤝 Let’s Build Something
+
 <div align="center">
 
-⚡ *"Code is easy. Building systems that scale is the real game."*
+I’m open to working on scalable platforms and high-performance systems.
+
+<br>
+
+<b>Clean code. Strong architecture. Real impact.</b>
 
 </div>
-
-<p align="center">
-
-  <img src="https://skillicons.dev/icons?i=php,laravel,vue,nuxt,react,docker,redis,postgres" />
-
-</p>
-<!-- update -->
