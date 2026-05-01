@@ -62,19 +62,11 @@ Not just code that works — systems that scale, perform, and last.
 
 ## 📊 GitHub Overview
 
-<div align="center">
+<p align="center">
 
-<img 
-  src="https://github-readme-stats.vercel.app/api?username=TFerreira25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" 
-/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TFerreira25&theme=tokyonight&hide_border=true" />
 
-<br><br>
-
-<img 
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=TFerreira25&layout=compact&theme=tokyonight&hide_border=true" 
-/>
-
-</div>
+</p>
 
 ---
 
