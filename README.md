@@ -90,3 +90,4 @@ Docker • Git • Postman • Azure • Jira
   <img src="https://skillicons.dev/icons?i=php,laravel,vue,nuxt,react,docker,redis,postgres" />
 
 </p>
+<!-- update -->
